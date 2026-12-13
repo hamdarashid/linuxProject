@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 650" role="img" aria-labelledby="title desc">
+  <title id="title">Robotics and intelligent systems illustration</title>
+  <desc id="desc">A friendly abstract robot surrounded by circuit paths, nodes, and soft green geometric shapes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#edf5e9"/><stop offset="1" stop-color="#d7ebe2"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcebe1"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e5051"/><stop offset="1" stop-color="#19343a"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="17" stdDeviation="17" flood-color="#406b5b" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="760" height="650" rx="34" fill="url(#bg)"/>
+  <circle cx="590" cy="125" r="78" fill="#c6e3d3" opacity=".65"/>
+  <circle cx="145" cy="505" r="95" fill="#c5e4d2" opacity=".5"/>
+  <g fill="none" stroke="#8eb9a1" stroke-width="3" stroke-linecap="round" opacity=".9">
+    <path d="M70 190h110v-52h75"/><path d="M510 190h82v-45h92"/><path d="M65 390h93v55h78"/><path d="M545 430h90v-54h67"/>
+    <path d="M380 65v63h54"/><path d="M380 570v-52h-65"/>
+  </g>
+  <g fill="#6c9a7b"><circle cx="255" cy="138" r="7"/><circle cx="684" cy="145" r="7"/><circle cx="236" cy="445" r="7"/><circle cx="702" cy="376" r="7"/><circle cx="434" cy="128" r="7"/><circle cx="315" cy="518" r="7"/></g>
+  <g filter="url(#shadow)">
+    <path d="M280 270c0-24 19-43 43-43h114c24 0 43 19 43 43v170c0 28-23 51-51 51H331c-28 0-51-23-51-51V270z" fill="url(#body)" stroke="#9bbba5" stroke-width="4"/>
+    <rect x="250" y="275" width="260" height="168" rx="54" fill="url(#face)"/>
+    <rect x="276" y="300" width="208" height="118" rx="38" fill="#244448"/>
+    <ellipse cx="332" cy="353" rx="13" ry="18" fill="#c2ef9a"/><ellipse cx="428" cy="353" rx="13" ry="18" fill="#c2ef9a"/>
+    <path d="M350 390q30 24 60 0" fill="none" stroke="#9dd9b6" stroke-width="7" stroke-linecap="round"/>
+    <path d="M380 225v-43" stroke="#638d74" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="380" cy="163" r="18" fill="#b9ed74" stroke="#729b77" stroke-width="5"/>
+    <path d="M280 335h-37q-25 0-25 25v32q0 25 25 25h17M480 335h37q25 0 25 25v32q0 25-25 25h-17" fill="none" stroke="#83a992" stroke-width="14" stroke-linecap="round"/>
+    <path d="M330 490v37q0 17 17 17h25M430 490v37q0 17-17 17h-25" fill="none" stroke="#71967e" stroke-width="16" stroke-linecap="round"/>
+    <rect x="350" y="465" width="60" height="12" rx="6" fill="#b9ed74"/>
+  </g>
+  <g fill="#fff" stroke="#c0d9c9" stroke-width="3">
+    <rect x="93" y="266" width="96" height="66" rx="14"/><rect x="575" y="267" width="94" height="66" rx="14"/>
+    <rect x="104" y="270" width="74" height="58" rx="10" fill="#e5f1e8"/><rect x="585" y="271" width="74" height="58" rx="10" fill="#e5f1e8"/>
+  </g>
+  <g fill="none" stroke="#77a588" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M125 310v-18l13-8 13 8v18l-13 8z"/><path d="M611 289h22M611 301h22M611 313h14"/>
+  </g>
+  <g fill="#779a82" font-family="monospace" font-size="12" letter-spacing="2"><text x="95" y="365">SENSORS</text><text x="580" y="365">SYSTEMS</text><text x="320" y="600">IDEAS INTO SYSTEMS</text></g>
+  <path d="M295 578h170" stroke="#a1c5aa" stroke-width="2" stroke-linecap="round"/>
+</svg>

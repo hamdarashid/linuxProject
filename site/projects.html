@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic and practical projects by Hamda Rashid in Linux, regular expressions, Git, and robotics workflows.">
+  <title>Hamda Rashid | Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Hamda Rashid home"><span class="brand-mark">HR</span><span>Hamda Rashid</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a class="active" aria-current="page" href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </nav>
+  </div></header>
+
+  <main id="main" class="container page-main">
+    <section class="page-heading"><p class="eyebrow">SELECTED COURSEWORK</p><h1>Projects &amp; <span>practice.</span></h1><p class="page-lede">A selection of learning projects where I practise technical concepts and turn them into repeatable workflows.</p></section>
+
+    <section class="projects-list">
+      <article class="project-card">
+        <div class="project-visual visual-terminal"><div class="terminal-window"><div class="terminal-top"><i></i><i></i><i></i><span>fleet.log</span></div><div class="terminal-lines"><span><b>$</b> grep -E 'ERROR|WARN' fleet.log</span><span class="terminal-warn">[RB-103] ERROR camera frame_drop</span><span class="terminal-ok">[RB-105] WARN gps weak signal</span><span><b>$</b> awk '/ERROR/ { print $3 }'</span><span class="terminal-muted">RB-103 &nbsp; RB-104 &nbsp; RB-105</span></div></div></div>
+        <div class="project-content"><p class="project-index">PROJECT 01 · LINUX FUNDAMENTALS</p><h2>Robot Log Detective</h2><p>A command-line log analysis exercise using grep, extended regular expressions, sed, and awk to identify robot warnings, errors, IP addresses, email addresses, and battery levels.</p><ul class="tag-list"><li>Linux</li><li>grep &amp; regex</li><li>sed</li><li>awk</li></ul><p class="project-status">Academic lab exercise</p></div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-visual visual-git"><div class="git-graphic"><div class="git-node node-one">main</div><div class="git-node node-two">feature</div><div class="git-node node-three">merge</div><span class="git-line line-one"></span><span class="git-line line-two"></span><span class="git-line line-three"></span><span class="git-caption">TRACK · BRANCH · MERGE</span></div></div>
+        <div class="project-content"><p class="project-index">PROJECT 02 · VERSION CONTROL</p><h2>NavBot Git Workflow</h2><p>A practice repository for learning Git fundamentals: committing changes, inspecting history, using branches, resolving merge conflicts, and working with a remote repository.</p><ul class="tag-list"><li>Git</li><li>GitHub</li><li>Command line</li><li>Collaboration</li></ul><p class="project-status">Academic lab exercise</p></div>
+      </article>
+
+      <article class="project-card project-card-current">
+        <div class="project-visual visual-cloud"><div class="cloud-stack"><span class="cloud-icon">☁</span><span class="stack-line"></span><span class="stack-box">EC2 · Docker · Nginx</span><span class="stack-line short"></span><span class="stack-box stack-box-small">Portfolio site</span></div></div>
+        <div class="project-content"><p class="project-index">PROJECT 03 · IN PROGRESS</p><h2>Cloud-Deployed Portfolio</h2><p>This portfolio project is being developed as part of my Linux Fundamentals semester work. The goal is to package a static website with Docker, deploy it on an Ubuntu EC2 server, and add health checks and automated backups.</p><ul class="tag-list"><li>Docker</li><li>AWS EC2</li><li>Bash</li><li>Nginx</li></ul><p class="project-status">Currently in progress</p></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span class="year">2026</span> Hamda Rashid</span><span>Built with HTML &amp; CSS</span><a href="https://github.com/hamdarashid" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+</body>
+</html>
