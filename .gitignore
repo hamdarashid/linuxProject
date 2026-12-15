@@ -1,6 +1,10 @@
-*.pem
+﻿*.pem
 .env
 *.log
 secrets.env
+*.tar.gz
 __pycache__/
 venv/
+backups/
+logs/
+evidence/lynis-report.dat
