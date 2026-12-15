@@ -1,0 +1,15 @@
+R4 Requirement 8 – Lynis Security Audit
+
+Installed and executed Lynis to audit the Ubuntu EC2 server.
+
+Applied recommendation DEB-0811:
+Installed apt-listchanges to display significant
+package changes before APT upgrades.
+
+Verified installation using dpkg-query.
+
+Performed another Lynis audit after the change.
+
+Evidence:
+lynis.log
+lynis-report.dat

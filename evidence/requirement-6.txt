@@ -1,0 +1,16 @@
+R4 Requirement 6 – SSH Login Monitoring
+
+Inspected SSH authentication logs using journalctl.
+Used grep to search for failed password attempts,
+failed public-key attempts and invalid users.
+
+Used awk to extract source IP addresses.
+Used sort and uniq -c to count repeated addresses.
+Used sort -nr to display the most frequent sources first.
+
+Result: No matching failed SSH login attempts were
+recorded during the seven-day inspection period.
+
+Evidence:
+failed-ssh-logins.txt
+ssh-source-counts.txt

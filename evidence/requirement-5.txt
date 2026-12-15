@@ -1,0 +1,16 @@
+R4 Requirement 5 – Unnecessary packages and services
+
+Removed:
+ModemManager – not required on this headless EC2 web server
+because the instance does not use mobile broadband modems.
+
+Reviewed:
+fwupd – retained because it is associated with the Ubuntu server
+package configuration.
+
+Automatic cleanup:
+apt autoremove --dry-run reported zero packages to remove.
+
+Evidence:
+services-before.txt
+services-after.txt
