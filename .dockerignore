@@ -1,0 +1,10 @@
+﻿.git
+.gitignore
+*.pem
+.env
+*.log
+secrets.env
+scripts/
+evidence/
+logs/
+backups/
